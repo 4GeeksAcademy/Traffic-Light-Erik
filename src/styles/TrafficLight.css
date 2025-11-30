@@ -16,7 +16,7 @@ body {
 .cable {
     position: absolute;
     background-color: black;
-    top: 24.5%;
+    top: 10%;
     left: 49.4%;
     width: 14px;
     height: 80px;
@@ -25,7 +25,7 @@ body {
 .wrapper {
     display: flex;
     justify-content: center;
-    padding: 30px;
+    padding: 50px;
 }
 
 .btn-container {
@@ -33,24 +33,46 @@ body {
     flex-direction: column;
     justify-content: space-around;
     align-items: center;
-    gap: 20px;
+    gap: 30px;
 }
 
 .button {
     border-radius: 50%;
-    border: 1px solid black;
-    padding: 15px;
+    padding: 30px;
     cursor: pointer;
 }
 
 .green {
     background-color: green;
+    border: 1px solid green;
 }
 
 .yellow {
     background-color: yellow;
+    border: 1px solid yellow;
 }
 
 .red {
     background-color: red;
+    border: 1px solid red;
+}
+
+.redActive {
+    box-shadow: 1px -1px 14px 16px rgba(204,26,26,1);
+}
+
+.yellowActive {
+    box-shadow: 1px -1px 14px 16px rgb(235, 232, 16);
+}
+
+.greenActive {
+    box-shadow: 1px -1px 14px 16px rgb(15, 161, 15);
+}
+
+.alternate {
+    background-color: #3B82F6;
+    color: white;
+    margin-top: 20px;
+    padding: 10px 30px;
+    margin-left: 20px;
 }
