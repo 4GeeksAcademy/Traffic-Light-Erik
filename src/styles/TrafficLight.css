@@ -4,6 +4,7 @@ body {
     align-items: center;
     justify-content: center;
     position: relative;
+     background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
 }
 
 .container {
@@ -16,7 +17,7 @@ body {
 .cable {
     position: absolute;
     background-color: black;
-    top: 10%;
+    top: 20.5%;
     left: 49.4%;
     width: 14px;
     height: 80px;
