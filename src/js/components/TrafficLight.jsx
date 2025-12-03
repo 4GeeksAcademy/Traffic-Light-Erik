@@ -10,7 +10,7 @@ const TrafficLight = () => {
 	const [light, setLight] = useState("")
 
 	return (
-		<div>
+		<div className="traffic-light">
 			<div className="cable"></div>
 			<div className="container">
 			<div className="wrapper">
